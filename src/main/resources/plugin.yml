@@ -1,0 +1,5 @@
+name: DisableNether
+version: '1.0-SNAPSHOT'
+main: org.tyjames03.disableNether.DisableNether
+api-version: '1.21'
+authors: [ tyjames03 ]
